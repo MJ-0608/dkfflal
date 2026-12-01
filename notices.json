@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-12-01T09:08:05+09:00",
-  "last_attempt_at": "2026-12-01T09:08:05+09:00",
-  "status": "ok",
-  "error": null,
+  "last_attempt_at": "2026-12-01T14:23:59+09:00",
+  "status": "error",
+  "error": "공지사항 (3202) page 1: table.bbsList is missing",
   "sources": [
     {
       "category": "notice",
